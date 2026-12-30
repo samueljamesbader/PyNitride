@@ -23,7 +23,7 @@ dependencies = [
 dev = [
     "pytest>=9.0.2,<10",
     "sphinx>=9.1.0,<10",
-    "pip-tools>=7.5.3,<8",
+    "pip-tools>=7.7.0,<8",
 
     # Not needed, but unless specified explicitly, other dependencies
     # may install this package on Windows but not Linux, which means
